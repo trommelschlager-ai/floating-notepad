@@ -1,2 +1,2 @@
-# Floating Notepad
-Android floating notes with local autosave. Grant display-over-other-apps permission to use the overlay. No internet permission required.
+# Плавающий блокнот
+Android 8+. Заметки хранятся локально. Разрешите отображение поверх других приложений. APK доступен в Actions после успешной сборки.
